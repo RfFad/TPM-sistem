@@ -107,6 +107,7 @@ const fileFilter = function (
     cb
 ) {
 
+
     const allowedExtensions = [
 
         '.pdf',
@@ -116,6 +117,7 @@ const fileFilter = function (
 
         '.xls',
         '.xlsx',
+        '.xlsm',
 
         '.ppt',
         '.pptx',
